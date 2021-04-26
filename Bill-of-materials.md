@@ -32,6 +32,6 @@
 | J5                                               | [HR911105A](http://www.hanrun.com/public/upload/down/2020/09-11/cc11be56d66bb63d5f1eeb85492439c0.pdf)                                   | THT                 | 1        |                             |
 | J6                                               | 2.54mm 2-rows × 3-pin header                | THT                 | 1        |                             |
 | J7                                               | 3.5mm, 2-pin screw terminal                 | THT                 | 1        |                             |
-| SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | PTS645                      |
+| SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | [C&K PTS645VK392LFS](https://www.mouser.com/datasheet/2/60/pts645-965362.pdf)                      |
 | BT1                                              | CR1220 battery holder                       | SMD                 | 1        |                             |
 |                                                  | 7.2V, 2.3-inch, red color 7-segment display | THT                 | 4        | FJS23101BH                  |
