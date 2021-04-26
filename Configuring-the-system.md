@@ -43,4 +43,4 @@ If the system is in the boot stage, the terminal may display startup logs as sim
     Receiving time from real-time clock...
     26-4-2021   11:19:47
 
-In this scenario, the menu system is available only after the system got bootup. During the bootup, *BUSY* and *SYNC* indicators got active. After the *BUSY* and *SYNC* indicators got turned off, hit the "*ENTER*" key to open the NTP clock driver menu.
+In this scenario, the menu system is available only after the system got bootup. During the bootup, *BUSY* and *SYNC* indicators got active. After *BUSY* and *SYNC* indicators got turned off, hit the "*ENTER*" key to open the NTP clock driver menu.
