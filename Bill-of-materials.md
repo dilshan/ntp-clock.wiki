@@ -37,3 +37,21 @@ The following tables contain components needed to assemble the NTP clock driver.
 | SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | [C&K PTS645VK392LFS](https://www.mouser.com/datasheet/2/60/pts645-965362.pdf)                      |
 | BT1                                              | CR1220 battery holder                       | SMD                 | 1        | [Harwin S8411-45R](https://www.mouser.com/datasheet/2/181/S8411R-1136243.pdf)                             |
 |                                                  | 7.2V, 2.3-inch, red color 7-segment display | THT                 | 4        | FJS23101BH or [SA23-11EWA](https://www.kingbrightusa.com/images/catalog/SPEC/SA23-11EWA.pdf)                  |
+
+## Semiconductor components
+
+This section contains a list of semiconductor components used in the NTP clock driver.
+
+| Reference designator | Value         | Quantity | Package   | Datasheet                                                                                                        |
+|----------------------|---------------|----------|-----------|------------------------------------------------------------------------------------------------------------------|
+| Q1, Q3, Q5, Q7       | BC817         | 4        | SOT-23    | https://assets.nexperia.com/documents/data-sheet/BC817_SER.pdf                                                   |
+| Q2, Q4, Q6, Q8       | BC858         | 4        | SOT-23    | https://assets.nexperia.com/documents/data-sheet/BC856_BC857_BC858.pdf                                           |
+| U1                   | ATmega328P    | 1        | TQFP-32   | https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf |
+| U2                   | ULN2803A      | 1        | SOIC-18W  | https://www.st.com/resource/en/datasheet/uln2804a.pdf                                                            |
+| U3                   | DS3231M       | 1        | SOIC-16W  | https://datasheets.maximintegrated.com/en/ds/DS3231M.pdf                                                         |
+| U4                   | PCF8574       | 1        | SOIC-16W  | https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf                                                      |
+| U5                   | CH340G        | 1        | SOIC-16   | https://datasheet.lcsc.com/lcsc/2008191806_WCH-Jiangsu-Qin-Heng-CH340G_C14267.pdf                                |
+| U6                   | ENC28J60-I/SS | 1        | SSOP-28   | https://ww1.microchip.com/downloads/en/DeviceDoc/39662e.pdf                                                      |
+| U7                   | L7808         | 1        | TO-252-3  | https://www.st.com/resource/en/datasheet/l78.pdf                                                                 |
+| U8                   | LM1117-3.3    | 1        | SOT-223-3 | https://www.onsemi.com/pdf/datasheet/lm1117-d.pdf                                                                |
+| U9                   | LM2596S-5     | 1        | TO-263-5  | https://www.ti.com/lit/gpn/LM2596                                                                                |
