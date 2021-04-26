@@ -33,5 +33,5 @@
 | J6                                               | 2.54mm 2-rows × 3-pin header                | THT                 | 1        |                             |
 | J7                                               | 3.5mm, 2-pin screw terminal                 | THT                 | 1        |                             |
 | SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | [C&K PTS645VK392LFS](https://www.mouser.com/datasheet/2/60/pts645-965362.pdf)                      |
-| BT1                                              | CR1220 battery holder                       | SMD                 | 1        |                             |
+| BT1                                              | CR1220 battery holder                       | SMD                 | 1        | [Harwin S8411-45R](https://www.mouser.com/datasheet/2/181/S8411R-1136243.pdf)                             |
 |                                                  | 7.2V, 2.3-inch, red color 7-segment display | THT                 | 4        | FJS23101BH                  |
