@@ -1,0 +1,37 @@
+| Designator                                       | Value                                       | Package             | Quantity | Notes                       |
+|--------------------------------------------------|---------------------------------------------|---------------------|----------|-----------------------------|
+| R1, R11, R13, R15, R17, R23                      | 22KΩ                                        | SMD 0805            | 6        |                             |
+| R2                                               | 0Ω                                          | SMD 0805            | 1        |                             |
+| R3, R4, R5, R6, R7, R8, R9                       | 220Ω                                        | SMD 0805            | 7        |                             |
+| R10                                              | 2.2KΩ                                       | SMD 0805            | 1        |                             |
+| R12, R14, R16, R18, R26, R27                     | 1KΩ                                         | SMD 0805            | 6        |                             |
+| R19, R20                                         | 4.7KΩ                                       | SMD 0805            | 2        |                             |
+| R21, R22                                         | 470Ω                                        | SMD 0805            | 2        |                             |
+| R24, R25                                         | 10KΩ                                        | SMD 0805            | 2        |                             |
+| R28                                              | 2.7KΩ                                       | SMD 0805            | 1        |                             |
+| R29, R30, R31, R32                               | 49.9Ω                                       | SMD 0805            | 4        | Tolerance: 1%               |
+| C1, C2                                           | 15pF                                        | SMD 0805            | 2        |                             |
+| C3, C4                                           | 22pF                                        | SMD 0805            | 2        |                             |
+| C5                                               | 10µF / 10V                                  | SMD 3216            | 1        | SMD Tantalum Capacitor      |
+| C6, C7                                           | 18pF                                        | SMD 0805            | 2        |                             |
+| C8, C9                                           | 0.01µF                                      | SMD 0805            | 2        |                             |
+| C10                                              | 220µF/ 16V                                  | THT                 | 1        |                             |
+| C11                                              | 470µF / 25V                                 | THT                 | 1        |                             |
+| C12, C20                                         | 0.1µF                                       | THT                 | 2        |                             |
+| C13, C14, C15, C16, C17, C18, C19, C21, C22, C23 | 0.1µF                                       | SMD 0805            | 10       |                             |
+| D1                                               | SS14                                        | SMD SMA             | 1        |                             |
+| L1                                               | 10µH                                        | SMD 0805            | 1        |                             |
+| L2                                               | 33µH                                        | SMD 10.4mm × 10.4mm | 1        | SMD shielded power inductor |
+| Y1                                               | 16.000MHz Crystal                           | HC49                | 1        |                             |
+| Y2                                               | 12.000MHz Crystal                           | HC49                | 1        |                             |
+| Y3                                               | 25.000MHz Crystal                           | HC49                | 1        |                             |
+| J1                                               | 2.54mm 8-pin header                         | THT                 | 1        |                             |
+| J2                                               | 2.54mm 4-pin header                         | THT                 | 1        |                             |
+| J3                                               | 2.54mm 2-rows × 4-pin header                | THT                 | 1        |                             |
+| J4                                               | Mini USB - Type B, 5-pin connector          | SMD                 | 1        |                             |
+| J5                                               | HR911105A                                   | THT                 | 1        |                             |
+| J6                                               | 2.54mm 2-rows × 3-pin header                | THT                 | 1        |                             |
+| J7                                               | 3.5mm, 2-pin screw terminal                 | THT                 | 1        |                             |
+| SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | PTS645                      |
+| BT1                                              | CR1220 battery holder                       | SMD                 | 1        |                             |
+|                                                  | 7.2V, 2.3-inch, red color 7-segment display | THT                 | 4        | FJS23101BH                  |
