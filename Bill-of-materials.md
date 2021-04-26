@@ -27,13 +27,13 @@ The following tables contain components needed to assemble the NTP clock driver.
 | Y1                                               | 16.000MHz Crystal                           | HC49                | 1        |                             |
 | Y2                                               | 12.000MHz Crystal                           | HC49                | 1        |                             |
 | Y3                                               | 25.000MHz Crystal                           | HC49                | 1        |                             |
-| J1                                               | 2.54mm, 8-pin header                         | THT (vertical)     | 1        |                             |
-| J2                                               | 2.54mm, 4-pin header                         | THT (vertical)     | 1        |                             |
-| J3                                               | 2.54mm, 2-rows × 4-pin header                | THT (vertical)     | 1        |                             |
+| J1                                               | 2.54mm, 8-pin header                         | THT (Vertical)     | 1        |                             |
+| J2                                               | 2.54mm, 4-pin header                         | THT (Vertical)     | 1        |                             |
+| J3                                               | 2.54mm, 2-rows × 4-pin header                | THT (Vertical)     | 1        |                             |
 | J4                                               | Mini USB - Type B, 5-pin connector          | SMD                 | 1        |                             |
 | J5                                               | [HR911105A](http://www.hanrun.com/public/upload/down/2020/09-11/cc11be56d66bb63d5f1eeb85492439c0.pdf)                                   | THT                 | 1        |                             |
-| J6                                               | 2.54mm 2-rows × 3-pin header                | THT                 | 1        |                             |
-| J7                                               | 3.5mm, 2-pin screw terminal                 | THT                 | 1        |                             |
+| J6                                               | 2.54mm 2-rows × 3-pin header                | THT (Vertical)      | 1        |                             |
+| J7                                               | 3.5mm, 2-pin screw terminal                 | THT (Vertical)      | 1        |                             |
 | SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | [C&K PTS645VK392LFS](https://www.mouser.com/datasheet/2/60/pts645-965362.pdf)                      |
 | BT1                                              | CR1220 battery holder                       | SMD                 | 1        | [Harwin S8411-45R](https://www.mouser.com/datasheet/2/181/S8411R-1136243.pdf)                             |
 |                                                  | 7.2V, 2.3-inch, red color 7-segment display | THT                 | 4        | FJS23101BH or [SA23-11EWA](https://www.kingbrightusa.com/images/catalog/SPEC/SA23-11EWA.pdf)                  |
