@@ -13,6 +13,8 @@ If compilation is successful following two files are generated in the source dir
 
 To upload the firmware, connect in-circuit programmer to the *ISP* header (J6) and upload the `netclk-atmega328a.ino.with_bootloader.standard.hex` file.
 
+![ISP pinouts](images/netclk-isp-pinout.jpg)
+
 After uploading the firmware, verify the fuse settings of the *ATmega328P* with the following list. If the fuse bit values are different, execute the fuse programming option of the programmer and set the fuse value(s) to the given configuration.
 
 - Low byte: `0xFF`
