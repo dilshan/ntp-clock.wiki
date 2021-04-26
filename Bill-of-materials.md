@@ -1,3 +1,5 @@
+The following tables contain components needed to assemble the NTP clock driver. To overcome the PCB manufacturing cost, and reduce the board size, we employ many surface-mounted components into this module.
+
 | Designator                                       | Value                                       | Package             | Quantity | Notes                       |
 |--------------------------------------------------|---------------------------------------------|---------------------|----------|-----------------------------|
 | R1, R11, R13, R15, R17, R23                      | 22KΩ                                        | SMD 0805            | 6        |                             |
@@ -25,9 +27,9 @@
 | Y1                                               | 16.000MHz Crystal                           | HC49                | 1        |                             |
 | Y2                                               | 12.000MHz Crystal                           | HC49                | 1        |                             |
 | Y3                                               | 25.000MHz Crystal                           | HC49                | 1        |                             |
-| J1                                               | 2.54mm 8-pin header                         | THT                 | 1        |                             |
-| J2                                               | 2.54mm 4-pin header                         | THT                 | 1        |                             |
-| J3                                               | 2.54mm 2-rows × 4-pin header                | THT                 | 1        |                             |
+| J1                                               | 2.54mm, 8-pin header                         | THT (vertical)     | 1        |                             |
+| J2                                               | 2.54mm, 4-pin header                         | THT (vertical)     | 1        |                             |
+| J3                                               | 2.54mm, 2-rows × 4-pin header                | THT (vertical)     | 1        |                             |
 | J4                                               | Mini USB - Type B, 5-pin connector          | SMD                 | 1        |                             |
 | J5                                               | [HR911105A](http://www.hanrun.com/public/upload/down/2020/09-11/cc11be56d66bb63d5f1eeb85492439c0.pdf)                                   | THT                 | 1        |                             |
 | J6                                               | 2.54mm 2-rows × 3-pin header                | THT                 | 1        |                             |
