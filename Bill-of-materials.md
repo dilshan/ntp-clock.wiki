@@ -21,7 +21,7 @@
 | C13, C14, C15, C16, C17, C18, C19, C21, C22, C23 | 0.1µF                                       | SMD 0805            | 10       |                             |
 | D1                                               | SS14                                        | SMD SMA             | 1        |                             |
 | L1                                               | 10µH                                        | SMD 0805            | 1        |                             |
-| L2                                               | 33µH                                        | SMD 10.4mm × 10.4mm | 1        | SMD shielded power inductor |
+| L2                                               | 33µH                                        | SMD                 | 1        |  10.4mm × 10.4mm Shielded Power Inductor |
 | Y1                                               | 16.000MHz Crystal                           | HC49                | 1        |                             |
 | Y2                                               | 12.000MHz Crystal                           | HC49                | 1        |                             |
 | Y3                                               | 25.000MHz Crystal                           | HC49                | 1        |                             |
@@ -29,7 +29,7 @@
 | J2                                               | 2.54mm 4-pin header                         | THT                 | 1        |                             |
 | J3                                               | 2.54mm 2-rows × 4-pin header                | THT                 | 1        |                             |
 | J4                                               | Mini USB - Type B, 5-pin connector          | SMD                 | 1        |                             |
-| J5                                               | HR911105A                                   | THT                 | 1        |                             |
+| J5                                               | [HR911105A](http://www.hanrun.com/public/upload/down/2020/09-11/cc11be56d66bb63d5f1eeb85492439c0.pdf)                                   | THT                 | 1        |                             |
 | J6                                               | 2.54mm 2-rows × 3-pin header                | THT                 | 1        |                             |
 | J7                                               | 3.5mm, 2-pin screw terminal                 | THT                 | 1        |                             |
 | SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | PTS645                      |
