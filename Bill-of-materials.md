@@ -36,7 +36,7 @@ The following tables contain components needed to assemble the NTP clock driver.
 | J7                                               | 3.5mm, 2-pin screw terminal                 | THT (Vertical)      | 1        |                             |
 | SW1                                              | 6mm angled tactile switch                   | THT                 | 1        | [C&K PTS645VK392LFS](https://www.mouser.com/datasheet/2/60/pts645-965362.pdf)                      |
 | BT1                                              | CR1220 battery holder                       | SMD                 | 1        | [Harwin S8411-45R](https://www.mouser.com/datasheet/2/181/S8411R-1136243.pdf)                             |
-|                                                  | 7.2V, 2.3-inch, red color 7-segment display | THT                 | 4        | FJS23101BH or [SA23-11EWA](https://www.kingbrightusa.com/images/catalog/SPEC/SA23-11EWA.pdf)                  |
+|                                                  | 7.2V, 2.3-inch, red color, common anode, 7-segment display | THT                 | 4        | FJS23101BH or [SA23-11EWA](https://www.kingbrightusa.com/images/catalog/SPEC/SA23-11EWA.pdf)                  |
 
 ## Semiconductor components
 
