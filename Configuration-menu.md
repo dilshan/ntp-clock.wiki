@@ -58,7 +58,7 @@ Display current RTC date and time as listed below:
      Time: 11:21:44 
      Date: 2021/4/26 
 
-Configure NTP server
+### Configure NTP server
 
 This option allows users to define the custom NTP server address and port. More details about this menu option are available at the [Configuring NTP server details](https://github.com/dilshan/ntp-clock/wiki/Configuring-NTP-server-details) section of this documentation.
 
