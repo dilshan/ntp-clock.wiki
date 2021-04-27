@@ -1,6 +1,6 @@
 In the default configuration, the NTP clock driver uses the *NIST* [time-a-g.nist.gov](https://tf.nist.gov/tf-cgi/servers.cgi) (`129.6.15.28`) NTP server to obtain NTP data. To point the NTP clock driver to the different NTP server, follow the steps listed below: 
 
-1. Open the NTP clock driver configuration menu by pressing the "ENTER" key on a terminal emulator program.
+1. Open the [NTP clock driver configuration](Configuring-the-system) menu by pressing the "*ENTER*" key on a terminal emulator program.
 2. Select option number `7` from the menu.
 3. Enter the IPv4 address of the NTP server.
 4. Enter the port number. (The default port number for network time protocol is `123`).
