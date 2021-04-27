@@ -13,6 +13,8 @@ The parameters which we used to manufacture the PCB is in the below table:
 | Surface finish   | HASL lead-free   |
 | PCB solder mask  | Green            |
 
+PCB of this project is fabricated by using PCBWay. The original version of this PCB is available to [order](https://www.pcbway.com/project/shareproject/NTP_based_digital_clock_panel.html) at the [PCBWay project directory](https://www.pcbway.com/project/shareproject/NTP_based_digital_clock_panel.html).
+
 3D model of the PCB is illustrated below:
 
 **Front view:**
